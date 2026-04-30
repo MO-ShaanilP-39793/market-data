@@ -1,0 +1,8 @@
+data/raw/
+data/processed/
+.pycache/
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+venv/
